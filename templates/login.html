@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Login Form Flask</title>
+    <link rel="stylesheet"
+          href="{{ url_for('static', filename='styles.css') }}">
+</head>
+<body>
+
+    <h1>Login Form Flask</h1>
+
+    <form action="/login" method="post">
+
+        <input type="text"
+               name="nama"
+               placeholder="Masukkan Nama">
+
+        <input type="text"
+               name="nim"
+               placeholder="Masukkan NIM">
+
+        <input type="text"
+               name="kelas"
+               placeholder="Masukkan Kelas">
+
+        <button type="submit">
+            Masukkan Identitas Mahasiswa
+        </button>
+
+    </form>
+
+</body>
+</html>
