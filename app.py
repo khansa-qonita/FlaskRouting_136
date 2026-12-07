@@ -17,8 +17,9 @@ def login():
     <p>Nama : {nama}</p>
     <p>NIM : {nim}</p>
     <p>Kelas : {kelas}</p>
-    
+
     """
 
 if __name__ == '__main__':
     app.run(debug=True)
+    
